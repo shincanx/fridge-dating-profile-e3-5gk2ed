@@ -1,5 +1,9 @@
 # You'd Be Competing With Brenda
 
+[![make.fun · u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/shincanx/fridge-dating-profile-e3-5gk2ed/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/shincanx/fridge-dating-profile-e3-5gk2ed/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
+
 Entry for the make.fun bounty "Your Fridge Writes Your Dating Profile":
 one funny line, the dating profile a fridge would write about its owner
 based on what is inside it. Here, the fridge's rival is Brenda, the
@@ -8,9 +12,6 @@ than anyone the owner has dated.
 
 Bounty: https://make.fun/c/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d
 
-![make.fun bounty](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d.svg)
-![make.fun rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/shincanx/fridge-dating-profile-e3-5gk2ed/rank.svg)
-![make.fun reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/shincanx/fridge-dating-profile-e3-5gk2ed/reward.svg)
 
 ## Run
 
